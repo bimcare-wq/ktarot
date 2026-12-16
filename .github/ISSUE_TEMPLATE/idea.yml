@@ -6,7 +6,7 @@ body:
     id: idea
     attributes:
       label: 아이디어
-      placeholder: "예: 내 방에 친구가 남긴 도장을 모아 보는 앨범이 있으면 좋겠어요"
+      placeholder: "예: 모은 카드를 친구에게 자랑할 수 있으면 좋겠어요"
     validations:
       required: true
   - type: textarea
