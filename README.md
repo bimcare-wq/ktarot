@@ -24,6 +24,31 @@ K-TAROT이 **어떤 원칙으로, 어떻게 만들어지고 있는지** 투명�
 - **개발자**: 코드 저장소는 비공개예요. 함께 만들고 싶다면 [CONTRIBUTING.md](CONTRIBUTING.md#개발자로-함께하기)를 봐 주세요. 초대해 드려요.
 - **보안 문제**: 공개 이슈 말고 [비공개 신고](../../security/advisories/new)로 알려 주세요.
 
+## 투자자·파트너를 환영합니다 🃏
+카드를 한 장 뽑아 보세요. 오늘의 카드는 **"파트너"**예요. 해석: 이 카드를 뽑은 분과 함께라면 어메이징한 일이 일어납니다.
+
+K-TAROT은 한국 문화를 입힌 수집형 타로예요. 역사 인물, 단청, 산사의 세계관 속에서 카드를 뽑고, 모으고, 친구에게 선물해요.
+우리는 타로를 세계가 즐기는 K-콘텐츠로 만들고 있어요.
+
+이런 분들과 함께하고 싶어요.
+- K-콘텐츠의 글로벌 가능성을 믿는 투자자
+- 굿즈·캐릭터·브랜드 협업을 하고 싶은 기업
+- 함께 만들고 싶은 개발자·작가·음악가
+
+관심 있으시면 [Issues](../../issues)에 "Partnership"이라고 남겨 주세요. 운명처럼 답장드릴게요.
+
+### Investors and partners welcome
+Draw a card. Today's card is *The Partner*. Meaning: team up with us and something amazing happens.
+
+K-TAROT is a collectible tarot wrapped in Korean culture. Draw, collect and gift cards inside a world of historic figures, dancheong colors and mountain temples. We are turning tarot into K-content the whole world can enjoy, like K-pop and K-dramas.
+
+We'd love to hear from:
+- Investors who believe in the global reach of K-content
+- Brands interested in merchandise, character or co-marketing collaborations
+- Developers, artists and musicians who want to build with us
+
+Interested? Open an [issue](../../issues) titled "Partnership". We'll answer like it was meant to be.
+
 ## 만드는 방식
 작은 팀이 AI(Claude)와 함께 만들어요. 사람이 쓴 것과 AI가 쓴 것을 **같은 기준**으로 검사하고,
 모든 변경은 자동 검사(비밀 키·금지 코드·전체 화면 열기)를 통과해야 배포돼요.
