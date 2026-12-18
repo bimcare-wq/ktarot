@@ -1,15 +1,15 @@
-name: 아이디어
-description: 이러면 더 재밌겠다 싶은 것을 알려 주세요
+name: 아이디어 / Idea
+description: 이러면 더 재밌겠다 싶은 것을 알려 주세요 / Share an idea (English is fine)
 labels: [idea]
 body:
   - type: textarea
     id: idea
     attributes:
-      label: 아이디어
+      label: 아이디어 / Idea
       placeholder: "예: 모은 카드를 친구에게 자랑할 수 있으면 좋겠어요"
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: 왜 있으면 좋을까요?
+      label: 왜 있으면 좋을까요? / Why would it help?

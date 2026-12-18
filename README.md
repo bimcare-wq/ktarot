@@ -2,6 +2,8 @@
 
 **한국의 이야기로 다시 그린 타로 22장.** 카드를 모으고, 오늘의 운을 읽고, 나만의 카드를 찾아가는 타로 서비스예요.
 
+> **English**: K-TAROT is a tarot service with 22 cards redrawn from Korean stories. Developers from anywhere are welcome — see [CONTRIBUTING.en.md](CONTRIBUTING.en.md).
+
 - 사이트: https://ktarot-nine.vercel.app
 - **2026년 12월 23일** 사전예약 랜딩과 웹 베타를 함께 열어요.
 - 2027년 1월부터 스토어 앱을 차례로 준비해요.
