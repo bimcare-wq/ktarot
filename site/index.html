@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>K-TAROT · 나를 찾는 여정 | 사전예약</title>
+<meta name="claude:search" content="K-TAROT 사전예약 웹사이트. 픽셀아트 성문을 지나 한국풍 타로 카드 22장과 마음당을 둘러보고, 오늘의 타로를 뽑고, 이메일로 대기 크루에 합류해요. 밤하늘 보라색과 금빛, 한지 배경의 랜딩페이지예요.">
+<meta name="description" content="한국의 이야기로 피어난 타로 카드 22장을 모으고, 내 카드로 오늘의 운을 보세요. 12월 23일 베타 체험, 2027년 1월 1일 정식 오픈. 가입하면 누구나 첫 가면 카드를 받아요.">
+<meta name="theme-color" content="#1A1430">
+<link rel="canonical" href="https://ktarot-nine.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ktarot-nine.vercel.app/">
+<meta property="og:site_name" content="K-TAROT">
+<meta property="og:title" content="K-TAROT · 나를 찾는 여정">
+<meta property="og:description" content="한국의 타로 카드 22장을 모으고, 내 카드로 오늘의 운을 보세요. 가입하면 누구나 첫 가면 카드를 받아요.">
+<meta property="og:image" content="https://ktarot-nine.vercel.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Nanum+Brush+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero-gate-tall.webp" media="(max-width:760px)">
+<link rel="preload" as="image" href="assets/img/hero-gate-wide.webp" media="(min-width:761px)">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/site.css?v=20261219d">
+</head>
+<body>
+<main>
+<div style="font-family:ChosunCentennial,serif;color:#F3EAD8;width:100%;min-width:0">
+
+<!-- NAV -->
+<header data-hidden-for-keyvisual style="display:none;position:relative;z-index:2;max-width:1320px;margin:0 auto;padding:24px 40px;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<a href="#top" style="display:flex;align-items:center;gap:12px">
+<svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#D9B26A" stroke-width="1.4" aria-hidden="true"><circle cx="20" cy="20" r="17"/><path d="M20 3l4.5 12.5L37 20l-12.5 4.5L20 37l-4.5-12.5L3 20l12.5-4.5z"/><circle cx="20" cy="20" r="4"/></svg>
+<span style="display:flex;flex-direction:column;line-height:1"><span style="font-family:Cinzel,serif;font-weight:700;font-size:24px;letter-spacing:.06em;color:#E8C77E">K-TAROT</span><span style="font-family:Cinzel,serif;font-size:10px;letter-spacing:.32em;color:#B9AC92;margin-top:5px">FIND YOUR TRUE CARD</span></span>
+</a>
+<nav aria-label="주 메뉴" class="kt-topnav" style="display:flex;flex-wrap:wrap;gap:28px;font-size:13px;letter-spacing:.14em;font-family:Cinzel,serif">
+<a href="#cards"><svg class="kh-ic" viewBox="0 0 24 24" fill="none" stroke="#D9B26A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><rect x="4" y="3" width="11" height="16" rx="1.5"/><path d="M9 21h9a2 2 0 0 0 2-2V7"/><path d="M9.5 8l1 2 2 .5-2 .5-1 2-1-2-2-.5 2-.5z"/></svg>카드</a><a href="#journey"><svg class="kh-ic" viewBox="0 0 24 24" fill="none" stroke="#D9B26A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6" stroke-dasharray="2 2.2"/></svg>모으는 법</a><a href="#temple"><svg class="kh-ic" viewBox="0 0 24 24" fill="none" stroke="#D9B26A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><path d="M2 10c3 0 6-2 10-6 4 4 7 6 10 6"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/><path d="M3 20h18"/></svg>마음당</a><a href="#join"><svg class="kh-ic" viewBox="0 0 24 24" fill="none" stroke="#D9B26A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>사전예약</a>
+</nav>
+<a href="#join" style="border:1px solid #D9B26A;padding:12px 26px;font-family:Cinzel,serif;font-size:13px;letter-spacing:.18em;color:#F1D9A0">ENTER</a>
+</header>
+
+<!-- HERO · 성문 (원샘 키비주얼 · 글자는 실제 글자) -->
+<section id="top" class="kh ">
+<div class="kh-art" id="kt-gate-art">
+<picture><source media="(max-width:760px)" srcset="assets/img/hero-gate-tall.webp" width="941" height="1672"><img class="kh-one" src="assets/img/hero-gate-wide.webp" width="1672" height="941" fetchpriority="high" alt="K-TAROT 성문 픽셀아트: 보름달과 벚꽃 아래, 해태 두 마리가 지키는 단청 성문 안에 금빛 고리가 열리고 0번 바보와 흰 강아지가 산 너머 세계로 걸어 들어가요"></picture>
+<div class="kh-glow" aria-hidden="true"></div>
+</div>
+<div class="kt-if" data-if="gateIdle">
+<nav class="kh-nav" aria-label="주 메뉴">
+<a class="kh-logo" href="#top"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#E8C77E" stroke-width="1.5" aria-hidden="true" style="width:3cqw;height:3cqw"><circle cx="20" cy="20" r="17"/><path d="M20 3l4.5 12.5L37 20l-12.5 4.5L20 37l-4.5-12.5L3 20l12.5-4.5z"/><circle cx="20" cy="20" r="4"/></svg><span><b>K-TAROT</b><i>FIND YOUR TRUE CARD</i></span></a>
+<div class="kh-menu"><a href="#cards"><svg class="kh-ic" viewBox="0 0 24 24" fill="none" stroke="#E8C77E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1.35cqw;height:1.35cqw"><rect x="4" y="3" width="11" height="16" rx="1.5"/><path d="M9 21h9a2 2 0 0 0 2-2V7"/><path d="M9.5 8l1 2 2 .5-2 .5-1 2-1-2-2-.5 2-.5z"/></svg>카드</a><a href="#journey"><svg class="kh-ic" viewBox="0 0 24 24" fill="none" stroke="#E8C77E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1.35cqw;height:1.35cqw"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6" stroke-dasharray="2 2.2"/></svg>모으는 법</a><a href="#temple"><svg class="kh-ic" viewBox="0 0 24 24" fill="none" stroke="#E8C77E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1.35cqw;height:1.35cqw"><path d="M2 10c3 0 6-2 10-6 4 4 7 6 10 6"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/><path d="M3 20h18"/></svg>마음당</a><a href="#join"><svg class="kh-ic" viewBox="0 0 24 24" fill="none" stroke="#E8C77E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:1.35cqw;height:1.35cqw"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>사전예약</a></div>
+<div class="kh-right"><div class="kt-lang kt-lang-hero" role="group" aria-label="언어 선택" translate="no"><button type="button" data-lang="ko" aria-pressed="true" aria-label="한국어">한국어</button><button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button></div><a class="kh-enter" href="#join"><span aria-hidden="true">✦</span>ENTER</a></div>
+</nav>
+<div class="kh-title">
+<h1>나를 찾는<span>여정<i class="kh-seal" aria-hidden="true" style="font-style:normal">眞</i></span></h1>
+<svg class="kh-brush" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C60 4 140 2 296 9 C200 10 120 14 30 17 Z" fill="#E8C77E"/></svg>
+<p>한국의 타로 카드 22장을 모으고,<br>내 카드로 오늘의 운을 보세요</p>
+</div>
+<button type="button" class="kh-cta" data-act="enterGate">지금, K-TAROT의 세계로 입장하기 <span aria-hidden="true">›</span></button>
+</div>
+<div class="kh-flash" id="kt-gate-flash" aria-hidden="true" style="opacity:0"></div>
+<div class="kt-if" data-if="gateIn" hidden>
+<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 40px;animation:gateUp .9s ease both">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:48px;max-width:1080px">
+<img src="assets/chars/char-00.webp" alt="한복을 입은 0번 바보와 흰 강아지" style="height:380px;width:auto;filter:drop-shadow(0 18px 28px rgba(90,40,10,.45))">
+<div style="max-width:520px;color:#2A1A0C">
+<p style="margin:0;font-family:Cinzel,serif;font-size:13px;letter-spacing:.3em;color:#7A4E1A">WELCOME TO K-TAROT</p>
+<h2 style="margin:14px 0 0;font-family:ChosunCentennial,serif;font-weight:500;font-size:50px;line-height:1.3">문을 지나면,<br>당신도 이 세계의 사람</h2>
+<p style="margin:22px 0 0;font-size:19px;line-height:1.75;color:#4A3420">성문을 지나는 순간 한복을 입었어요.<br>이제 가면 아래 진짜 얼굴을 찾으러 가요.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
+<a href="#join" style="background:#2A1A0C;color:#F1D9A0;padding:18px 28px;font-weight:700;font-size:16px">사전예약하고 오픈 알림 받기</a>
+<a href="#universe" style="border:1px solid #7A4E1A;color:#2A1A0C;padding:18px 24px;font-size:16px">세계관 보기</a>
+</div>
+<button type="button" data-act="replayGate" style="margin-top:18px;border:0;background:transparent;color:#7A4E1A;font-family:inherit;font-size:14px;cursor:pointer;padding:6px 0">↺ 다시 보기</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- HOW TO PLAY -->
+<section id="how" aria-label="K-TAROT은 이렇게 놀아요" style="background:#120D0A;padding:56px 24px 60px;border-top:1px solid rgba(217,178,106,.35);border-bottom:1px solid rgba(217,178,106,.2)">
+<div style="max-width:1100px;margin:0 auto">
+<p style="margin:0;text-align:center;font-family:Cinzel,serif;font-size:13px;letter-spacing:.3em;color:#D9B26A">HOW TO PLAY</p>
+<h2 style="margin:10px 0 0;text-align:center;font-family:ChosunCentennial,serif;font-weight:500;font-size:34px;line-height:1.35;color:#FFF3D6">이렇게 놀아요</h2>
+<ol style="list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+<li style="padding:24px 22px;border:1px solid rgba(217,178,106,.45);border-radius:16px;background:radial-gradient(circle at 85% 0%,rgba(217,178,106,.16),transparent 60%),#1A130E"><span aria-hidden="true" style="display:inline-flex;width:44px;height:44px;border-radius:50%;background:#D9B26A;color:#1A120A;align-items:center;justify-content:center;font-family:Cinzel,serif;font-size:20px">1</span><strong style="display:block;margin-top:14px;font-family:ChosunCentennial,serif;font-weight:500;font-size:22px;color:#FFF3D6">매일 카드 한 장, 무료</strong><span style="display:block;margin-top:8px;font-size:15.5px;line-height:1.7;color:#CFC3AA">아침마다 오늘의 카드가 도착해요. 뒤집으면 오늘의 한 줄이 나와요.</span></li>
+<li style="padding:24px 22px;border:1px solid rgba(217,178,106,.45);border-radius:16px;background:radial-gradient(circle at 85% 0%,rgba(217,178,106,.16),transparent 60%),#1A130E"><span aria-hidden="true" style="display:inline-flex;width:44px;height:44px;border-radius:50%;background:#D9B26A;color:#1A120A;align-items:center;justify-content:center;font-family:Cinzel,serif;font-size:20px">2</span><strong style="display:block;margin-top:14px;font-family:ChosunCentennial,serif;font-weight:500;font-size:22px;color:#FFF3D6">미션으로 22장 모으기</strong><span style="display:block;margin-top:8px;font-size:15.5px;line-height:1.7;color:#CFC3AA">보물찾기와 미션으로 가면 카드를 모아요. 다섯 장이면 진짜 카드가 나와요.</span></li>
+<li style="padding:24px 22px;border:1px solid rgba(217,178,106,.45);border-radius:16px;background:radial-gradient(circle at 85% 0%,rgba(217,178,106,.16),transparent 60%),#1A130E"><span aria-hidden="true" style="display:inline-flex;width:44px;height:44px;border-radius:50%;background:#D9B26A;color:#1A120A;align-items:center;justify-content:center;font-family:Cinzel,serif;font-size:20px">3</span><strong style="display:block;margin-top:14px;font-family:ChosunCentennial,serif;font-weight:500;font-size:22px;color:#FFF3D6">내 카드로 운세 보기</strong><span style="display:block;margin-top:8px;font-size:15.5px;line-height:1.7;color:#CFC3AA">연애, 재회, 속마음까지. 캐릭터가 카톡처럼 상담해 줘요.</span></li>
+</ol>
+<p style="margin:26px 0 0;text-align:center;display:flex;flex-wrap:wrap;justify-content:center;gap:12px"><a href="#join" style="display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;background:linear-gradient(180deg,#F1D9A0,#C99A45);color:#1A120A;font-size:16px;font-weight:700">사전예약하고 오픈 알림 받기 <span aria-hidden="true">›</span></a><a href="app/year/" style="display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;border:1px solid #D9B26A;color:#FFF3D6;font-size:16px">2027 나의 올해 카드 보기 <small style="color:#D9B26A;font-size:13px">무료 · 로그인 없이</small> <span aria-hidden="true">›</span></a></p>
+</div>
+</section>
+
+<!-- FAKE CARD · MIRROR -->
+<section id="universe" class="hangul-night" style="padding:120px 40px">
+<div style="max-width:1320px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 380px;max-width:460px">
+<div style="display:flex;gap:14px;align-items:flex-end;justify-content:flex-start;margin:0 0 28px"><img src="assets/chars/char-00.webp" alt="큐레이터 0번 바보와 흰 강아지" style="height:112px;width:auto;flex:0 0 auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.28))"><div style="max-width:380px;background:#1F1810;border:1px solid #6B5530;border-radius:16px 16px 16px 2px;padding:12px 16px;text-align:left"><span style="display:block;font-size:12px;letter-spacing:.06em;color:#D9B26A">큐레이터 · 0번 바보</span><span style="font-family:ChosunCentennial,serif;font-size:16px;line-height:1.6;color:#F3EAD8">안녕, 나는 0번 바보야. 이 여행의 안내를 맡았어. 먼저 거울부터 볼까?</span></div></div>
+<p style="margin:0 0 18px;font-family:Cinzel,serif;font-size:13px;letter-spacing:.3em;color:#D9B26A">FAKE CARD</p>
+<h2 class="u-h2" style="margin:0;font-family:ChosunCentennial,serif;font-weight:500;font-size:44px;line-height:1.35;color:#F3EAD8">당신이 보여주는 모습은<br>정말 당신인가요?</h2>
+<p style="margin:28px 0 0;font-size:17px;line-height:1.9;color:#CFC3AA">먹고살기 위해 우리는 매일 가면을 씁니다.<br>슬퍼도 웃는 얼굴, 성공한 사람처럼, 괜찮은 사람처럼.<br>그 가면이 바로 당신의 <span style="color:#F1D9A0">페이크 카드</span>입니다.</p>
+<p style="margin:20px 0 0;font-size:17px;line-height:1.9;color:#CFC3AA">하지만 가면 아래에는 아직 꿈이 남아 있습니다.<br>잊기 전에, 바래기 전에, 찾으러 가세요.</p>
+</div>
+<div class="mirror-art u-mirror" role="img" aria-label="금 간 거울 앞에 선 소년과 흰 강아지, 주위에 떠 있는 카드들" style="flex:1 1 520px;min-height:560px;border:1px solid rgba(217,178,106,.35)"></div>
+</div>
+</section>
+
+<!-- Q-ANI GALLERY -->
+<section id="cards" class="hangul-paper" style="color:#2A2016;padding:110px 40px 90px">
+<div style="max-width:1320px;margin:0 auto">
+<div style="display:flex;gap:14px;align-items:flex-end;justify-content:center;margin:0 0 28px"><img src="assets/chars/char-00.webp" alt="큐레이터 0번 바보와 흰 강아지" style="height:112px;width:auto;flex:0 0 auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.28))"><div style="max-width:380px;background:#FFFBF2;border:1px solid #D2BB8C;border-radius:16px 16px 16px 2px;padding:12px 16px;text-align:left"><span style="display:block;font-size:12px;letter-spacing:.06em;color:#7A5718">큐레이터 · 0번 바보</span><span style="font-family:ChosunCentennial,serif;font-size:16px;line-height:1.6;color:#2A2016">이 스물두 명이 이 세계에 살아. 매일 한 명씩 너를 찾아갈 거야.</span></div></div>
+<p style="margin:0;text-align:center;font-family:Cinzel,serif;font-size:13px;letter-spacing:.3em;color:#7A5718">MASKED EDITION</p>
+<h2 style="margin:14px 0 0;text-align:center;font-family:ChosunCentennial,serif;font-weight:400;font-size:44px">스물두 장의 가면</h2>
+<p style="margin:14px auto 0;max-width:560px;text-align:center;font-size:17px;line-height:1.8;color:#5E5140">한국의 역사와 문화를 품은 메이저 아르카나 22장. 지금은 모두 가면을 쓰고 있어요. 카드를 누르면 가면 아래 기본 얼굴(오리지널 +1)을 미리 볼 수 있어요. +2부터 +10까지는 앱에서 리아트로 하나씩 봉인이 풀려요.</p>
+<div class="q22g" style="margin-top:48px;display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:18px 14px"><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="0번 바보 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-00.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">0 · 바보</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="1번 마법사 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-01.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">1 · 마법사</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="2번 여사제 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-02.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">2 · 여사제</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="3번 여황제 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-03.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">3 · 여황제</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="4번 황제 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-04.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">4 · 황제</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="5번 교황 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-05.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">5 · 교황</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="6번 연인 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-06.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">6 · 연인</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="7번 전차 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-07.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">7 · 전차</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="8번 힘 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-08.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">8 · 힘</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="9번 은둔자 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-09.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">9 · 은둔자</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="10번 운명의 수레바퀴 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-10.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">10 · 운명의 수레바퀴</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="11번 정의 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-11.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">11 · 정의</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="12번 매달린 남자 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-12.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">12 · 매달린 남자</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="13번 죽음 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-13.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">13 · 죽음</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="14번 절제 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-14.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">14 · 절제</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="15번 악마 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-15.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">15 · 악마</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="16번 타워 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-16.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">16 · 타워</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="17번 스타 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-17.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">17 · 스타</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="18번 달 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-18.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">18 · 달</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="19번 태양 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-19.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">19 · 태양</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="20번 심판 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-20.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">20 · 심판</figcaption></figure></div><div class="q22"><figure style="margin:0;display:flex;flex-direction:column;gap:6px"><div role="img" aria-label="21번 세계 페이크 카드 · 가면을 쓴 모습" style="width:100%;aspect-ratio:540/898;border-radius:4.5%/2.7%;overflow:hidden;box-shadow:0 6px 14px rgba(42,32,22,.18);background:url(assets/cards/fake-21.webp?v=2) center/100% 100% no-repeat"></div><figcaption style="font-size:13px;text-align:center;color:#5E5140">21 · 세계</figcaption></figure></div></div>
+</div>
+</section>
+
+
+<!-- 초보 배우기 (12/19) : js/guide.js 의 basics 로 채워요 -->
+<section id="learn" class="hangul-paper" style="color:#2A2016;padding:90px 40px 100px;border-top:1px solid rgba(184,154,94,.35)">
+<div style="max-width:880px;margin:0 auto">
+<p style="margin:0;text-align:center;font-family:Cinzel,serif;font-size:13px;letter-spacing:.3em;color:#7A5718">TAROT 101</p>
+<h2 style="margin:14px 0 0;text-align:center;font-family:ChosunCentennial,serif;font-weight:400;font-size:40px">타로가 처음이라면</h2>
+<p style="margin:14px auto 0;max-width:560px;text-align:center;font-size:17px;line-height:1.8;color:#5E5140">카드 한 장을 읽는 데 필요한 것만 모았어요. 궁금한 칸을 눌러 펼쳐 보세요. 카드마다 자세한 풀이는 위 「스물두 장의 가면」에서 카드를 누르면 나와요.</p>
+<div id="kt-learn" class="kt-learn" style="margin-top:36px"></div>
+<p style="margin:40px 0 0;text-align:center"><a href="app/#/App39_WorldCodex" style="display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;background:#2A2016;color:#F1D9A0;font-size:16px">세계관 · 카드 도감과 히스토리 전체 보기 <span aria-hidden="true">→</span></a></p>
+</div>
+</section>
+
+<!-- JOURNEY · NIGHT TO DAWN -->
+<section id="journey" class="jx" style="padding:110px 40px 150px">
+<img class="jx-side jx-l" src="assets/img/45bd6be63d.webp" alt="" aria-hidden="true">
+<img class="jx-side jx-r" src="assets/img/9466e38cec.webp" alt="" aria-hidden="true">
+<div style="position:relative;max-width:1320px;margin:0 auto">
+<p style="margin:0 0 14px;text-align:center;font-family:Cinzel,serif;font-size:13px;letter-spacing:.3em;color:#E8C77E">— FROM FAKE TO ORIGINAL —</p>
+<h2 class="u-h2" style="margin:0;text-align:center;font-family:ChosunCentennial,serif;font-weight:500;font-size:44px;color:#FFF3D6;text-shadow:0 2px 18px rgba(232,199,126,.25)">가면 다섯 장, 진짜 한 장</h2>
+<span aria-hidden="true" style="display:block;width:220px;height:1px;margin:16px auto 0;background:linear-gradient(90deg,rgba(232,199,126,0),#E8C77E,rgba(232,199,126,0))"></span>
+<p style="margin:16px auto 0;max-width:560px;text-align:center;font-size:17px;line-height:1.8;color:#E5D8BD">카드를 모을수록 당신의 밤은 새벽이 되고, 새벽은 아침이 됩니다.</p>
+<div style="margin-top:36px"><div style="display:flex;gap:14px;align-items:flex-end;justify-content:center;margin:0 0 34px"><img src="assets/chars/char-00.webp" alt="큐레이터 0번 바보와 흰 강아지" style="height:96px;width:auto;flex:0 0 auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.28))"><div style="max-width:400px;background:rgba(24,16,36,.88);border:1px solid rgba(232,199,126,.55);border-radius:16px 16px 16px 2px;padding:12px 16px;text-align:left"><span style="display:block;font-size:12px;letter-spacing:.06em;color:#E8C77E">큐레이터 · 0번 바보</span><span style="font-family:ChosunCentennial,serif;font-size:16px;line-height:1.6;color:#F3EAD8">아무 가면이나 다섯 장이면 가면이 깨져. 누가 나올지는 그날의 운이야.</span></div></div></div>
+<ol class="jx-grid">
+<li class="jx-card"><span class="jx-eye">01 · COLLECT</span><strong class="jx-t">페이크 카드 5장</strong><span class="jx-d">미션, 오늘의 타로, 실물 굿즈로 가면을 모아요.</span><img class="jx-art" src="assets/img/264cb8d951.webp" alt="금빛 테두리의 페이크 카드 다섯 장" loading="lazy"></li>
+<li class="jx-card"><span class="jx-eye">02 · UNION</span><strong class="jx-t">가면이 깨지는 순간</strong><span class="jx-d">다섯 장을 합성하면 가면 아래 오리지널 카드가 드러나요.</span><img class="jx-art" src="assets/img/19e264c104.webp" alt="다섯 장이 모여 빛나는 오리지널 카드 한 장이 되는 모습" loading="lazy"></li>
+<li class="jx-card"><span class="jx-eye">03 · RE:ART +10</span><strong class="jx-t">열 개의 화풍</strong><span class="jx-d">강화할 때마다 같은 인물이 새 화풍으로 다시 그려져요. +10은 작가의 원화예요.</span><img class="jx-art" src="assets/img/59af7363d5.webp" alt="흑백 스케치에서 색을 입은 +10 카드로 바뀌는 0번 바보" loading="lazy"></li>
+<li class="jx-card"><span class="jx-eye">04 · UNKNOWN</span><strong class="jx-t">실패해도 남는 조각</strong><span class="jx-d">강화에 실패해도 언노운 조각이 남아 다음 도전을 지켜줘요.</span><img class="jx-art" src="assets/img/431a2a2e33.webp" alt="달 문양이 새겨진 보랏빛 언노운 조각" loading="lazy"></li>
+</ol>
+</div>
+</section>
+
+
+<!-- MISSIONS · DAY -->
+<section id="missions" class="msx" style="color:#2A2016;padding:120px 40px 0">
+<img class="msx-tl" src="assets/img/d07858fd16.webp" alt="" aria-hidden="true"><img class="msx-tr" src="assets/img/7be68a8976.webp" alt="" aria-hidden="true">
+<div style="position:relative;z-index:1;max-width:1320px;margin:0 auto">
+<p style="margin:0 0 18px;font-family:Cinzel,serif;font-size:13px;letter-spacing:.3em;color:#7A5718">22 DOORS · 22 MISSIONS</p>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
+<h2 style="margin:0;font-family:ChosunCentennial,serif;font-weight:500;font-size:44px;line-height:1.35">숨겨진 22개의 문을 열어라</h2>
+<p style="margin:0;max-width:420px;font-size:17px;line-height:1.8;color:#5E5140">어릴 적 소풍날의 보물찾기처럼. 단서를 따라 화면 안과 밖에 숨겨진 쪽지를 찾아요.</p>
+</div>
+<img class="msx-fool" src="assets/img/74249efb30.webp" alt="빛나는 카드를 높이 든 0번 바보와 웃는 흰 강아지" loading="lazy">
+<div style="margin-top:40px"><div style="display:flex;gap:14px;align-items:flex-end;justify-content:flex-start;margin:0 0 28px"><img src="assets/chars/char-00.webp" alt="큐레이터 0번 바보와 흰 강아지" style="height:112px;width:auto;flex:0 0 auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.28))"><div style="max-width:380px;background:#FFFBF2;border:1px solid #D2BB8C;border-radius:16px 16px 16px 2px;padding:12px 16px;text-align:left"><span style="display:block;font-size:12px;letter-spacing:.06em;color:#7A5718">큐레이터 · 0번 바보</span><span style="font-family:ChosunCentennial,serif;font-size:16px;line-height:1.6;color:#2A2016">단서는 생각보다 가까이 있어. 돌 밑, 책 사이, 그림 뒤를 잘 봐.</span></div></div></div>
+<div style="margin-top:8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+<div class="msn" style="position:relative;background:rgba(255,251,242,.94);border:1px solid #D9B26A;box-shadow:inset 0 0 0 4px rgba(255,251,242,.94),inset 0 0 0 5px rgba(217,178,106,.35),0 8px 22px rgba(122,87,24,.1);border-radius:6px;padding:28px 24px;padding-right:96px"><img class="msn-chest" src="assets/img/cbbbe16951.webp" alt="청동 보물상자" loading="lazy"><span style="font-family:Cinzel,serif;font-size:13px;color:#7A5718">MISSION 01–05</span><h3 style="margin:10px 0 8px;font-family:ChosunCentennial,serif;font-size:21px">소풍의 시작</h3><p style="margin:0;font-size:15px;line-height:1.7;color:#5E5140">운명 카드, 오늘의 타로, 그림 속 숨은 숫자</p></div>
+<div class="msn" style="position:relative;background:rgba(255,251,242,.94);border:1px solid #D9B26A;box-shadow:inset 0 0 0 4px rgba(255,251,242,.94),inset 0 0 0 5px rgba(217,178,106,.35),0 8px 22px rgba(122,87,24,.1);border-radius:6px;padding:28px 24px;padding-right:96px"><img class="msn-chest" src="assets/img/b1642226f2.webp" alt="은 보물상자" loading="lazy"><span style="font-family:Cinzel,serif;font-size:13px;color:#7A5718">MISSION 06–12</span><h3 style="margin:10px 0 8px;font-family:ChosunCentennial,serif;font-size:21px">보물상자 열기</h3><p style="margin:0;font-size:15px;line-height:1.7;color:#5E5140">수수께끼 한 줄을 풀고 테마 카드를 모아요</p></div>
+<div class="msn" style="position:relative;background:rgba(255,251,242,.94);border:1px solid #D9B26A;box-shadow:inset 0 0 0 4px rgba(255,251,242,.94),inset 0 0 0 5px rgba(217,178,106,.35),0 8px 22px rgba(122,87,24,.1);border-radius:6px;padding:28px 24px;padding-right:96px"><img class="msn-chest" src="assets/img/cfc6d3cb62.webp" alt="금 봉황 보물상자" loading="lazy"><span style="font-family:Cinzel,serif;font-size:13px;color:#7A5718">MISSION 13–15</span><h3 style="margin:10px 0 8px;font-family:ChosunCentennial,serif;font-size:21px">동네 보물찾기</h3><p style="margin:0;font-size:15px;line-height:1.7;color:#5E5140">역사 장소와 돌 밑에 숨은 실물 쪽지</p></div>
+<div class="msn" style="position:relative;background:rgba(255,251,242,.94);border:1px solid #D9B26A;box-shadow:inset 0 0 0 4px rgba(255,251,242,.94),inset 0 0 0 5px rgba(217,178,106,.35),0 8px 22px rgba(122,87,24,.1);border-radius:6px;padding:28px 24px;padding-right:96px"><img class="msn-chest" src="assets/img/f09c478b4a.webp" alt="옥 보물상자" loading="lazy"><span style="font-family:Cinzel,serif;font-size:13px;color:#7A5718">MISSION 16–19</span><h3 style="margin:10px 0 8px;font-family:ChosunCentennial,serif;font-size:21px">함께, 그리고 마지막 보물</h3><p style="margin:0;font-size:15px;line-height:1.7;color:#5E5140">크루 결성부터 22장의 여정 완성까지</p></div>
+</div>
+<div style="margin-top:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+<div class="msn-h" style="border:1px solid #B8892F;box-shadow:inset 0 0 0 3px #2A2016,inset 0 0 0 4px rgba(217,178,106,.35);border-radius:6px;background:#2A2016;color:#F3EAD8;padding:22px 24px;display:flex;gap:16px;align-items:center"><span class="msn-q" aria-hidden="true"><img src="assets/img/bdf18ef223.webp" alt="" loading="lazy"><b>?</b></span><div><span style="font-family:Cinzel,serif;font-size:12px;letter-spacing:.2em;color:#D9B26A">HIDDEN 20</span><p style="margin:6px 0 0;font-family:ChosunCentennial,serif;font-size:19px">K-TAROT 유니버스를 확장하라</p></div></div>
+<div class="msn-h" style="border:1px solid #B8892F;box-shadow:inset 0 0 0 3px #2A2016,inset 0 0 0 4px rgba(217,178,106,.35);border-radius:6px;background:#2A2016;color:#F3EAD8;padding:22px 24px;display:flex;gap:16px;align-items:center"><span class="msn-q" aria-hidden="true"><img src="assets/img/bdf18ef223.webp" alt="" loading="lazy"><b>?</b></span><div><span style="font-family:Cinzel,serif;font-size:12px;letter-spacing:.2em;color:#D9B26A">HIDDEN 21</span><p style="margin:6px 0 0;font-family:ChosunCentennial,serif;font-size:19px">K-TAROT 코스프레</p></div></div>
+<div class="msn-h" style="border:1px solid #B8892F;box-shadow:inset 0 0 0 3px #2A2016,inset 0 0 0 4px rgba(217,178,106,.35);border-radius:6px;background:#2A2016;color:#F3EAD8;padding:22px 24px;display:flex;gap:16px;align-items:center"><span class="msn-q" aria-hidden="true"><img src="assets/img/bdf18ef223.webp" alt="" loading="lazy"><b>?</b></span><div><span style="font-family:Cinzel,serif;font-size:12px;letter-spacing:.2em;color:#D9B26A">HIDDEN 22</span><p style="margin:6px 0 0;font-family:ChosunCentennial,serif;font-size:19px">별들이 모이는 타로 콘서트</p></div></div>
+</div>
+</div>
+<img class="msx-pond" src="assets/img/4f08f54594.webp" alt="" aria-hidden="true">
+</section>
+
+<!-- MIND TEMPLE -->
+<section id="temple" style="background:radial-gradient(ellipse 60% 40% at 88% 8%,rgba(255,238,200,.75),transparent 70%),radial-gradient(ellipse 50% 35% at 6% 92%,rgba(244,212,206,.32),transparent 70%),radial-gradient(ellipse 70% 30% at 50% 48%,rgba(255,250,238,.55),transparent 75%),linear-gradient(180deg,#F8F0E2 0%,#F4E9D6 45%,#F1E3CB 100%);color:#2A2016;padding:110px 40px 120px;position:relative;overflow:hidden">
+<svg class="tp-mt" viewBox="0 0 1440 300" preserveAspectRatio="none" style="position:absolute;left:0;top:120px;width:100%;height:300px;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)" aria-hidden="true"><path d="M0 220 L160 120 L300 190 L460 80 L640 200 L820 110 L1000 190 L1180 90 L1440 200 L1440 300 L0 300Z" fill="#EDE0C8"/><path d="M0 260 L220 170 L420 240 L600 160 L820 250 L1040 170 L1260 240 L1440 190 L1440 300 L0 300Z" fill="#E6D6BA"/></svg>
+<div style="max-width:1320px;margin:0 auto;position:relative">
+<p style="margin:0;text-align:center;font-family:Cinzel,serif;font-size:13px;letter-spacing:.3em;color:#7A5718">MIND TEMPLE</p>
+<h2 style="margin:14px 0 0;text-align:center;font-family:ChosunCentennial,serif;font-weight:400;font-size:46px">마음당</h2>
+<div style="margin-top:28px"><div style="display:flex;gap:14px;align-items:flex-end;justify-content:center;margin:0 0 28px"><img src="assets/chars/char-00.webp" alt="큐레이터 0번 바보와 흰 강아지" style="height:112px;width:auto;flex:0 0 auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.28))"><div style="max-width:380px;background:#FFFBF2;border:1px solid #D2BB8C;border-radius:16px 16px 16px 2px;padding:12px 16px;text-align:left"><span style="display:block;font-size:12px;letter-spacing:.06em;color:#7A5718">큐레이터 · 0번 바보</span><span style="font-family:ChosunCentennial,serif;font-size:16px;line-height:1.6;color:#2A2016">여기선 쉬고, 점치고, 보물도 찾아. 그림 속 반짝이는 곳을 눌러 봐!</span></div></div></div>
+<p style="margin:0 auto;max-width:560px;text-align:center;font-size:18px;line-height:1.8;color:#5E5140">타로와 쉼과 보물찾기가 한 마당에 있는 곳.<br>본당에서 오늘의 카드를 뽑고, 마당 곳곳에 숨은 쪽지를 찾아요.</p>
+<div style="position:relative;width:100%;aspect-ratio:1320/640;margin-top:40px">
+<svg viewBox="0 0 1320 640" style="position:absolute;inset:0;width:100%;height:100%" aria-hidden="true"><path d="M250 600 C 420 610, 560 560, 760 520" fill="none" stroke="#B8892F" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/></svg>
+<img src="assets/img/temple-hall.webp" alt="마음당 본당 픽셀아트: 등불이 켜진 문살과 소나무, 석등" style="position:absolute;right:0;top:0;width:66%;height:auto;image-rendering:pixelated">
+<img src="assets/img/temple-gate.webp" alt="마음당 출입문 픽셀아트: 돌담 사이 등불 밝힌 문" style="position:absolute;left:0;bottom:0;width:38%;height:auto;image-rendering:pixelated;filter:drop-shadow(0 18px 20px rgba(42,32,22,.25))">
+<img src="assets/chars/char-00.webp" alt="출입구로 걸어오는 0번 바보와 흰 강아지" style="position:absolute;left:33%;bottom:1%;height:24%;width:auto;filter:drop-shadow(0 10px 10px rgba(42,32,22,.3))">
+<img src="assets/chars/char-17.webp" alt="본당 앞의 17번 스타" style="position:absolute;left:52%;bottom:12%;height:22%;width:auto;filter:drop-shadow(0 10px 10px rgba(42,32,22,.3))">
+<img src="assets/chars/char-05.webp" alt="본당 마루의 5번 훈장님과 동자들" style="position:absolute;right:20%;bottom:20%;height:17%;width:auto;filter:drop-shadow(0 8px 8px rgba(42,32,22,.3))">
+<button type="button" class="kt-spot" data-spot="0" aria-label="숨은 쪽지 1" style="left:5%;top:50%"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A2016" stroke-width="2" aria-hidden="true"><path d="M5 4h14v16l-7-4-7 4z"/></svg></button>
+<button type="button" class="kt-spot" data-spot="1" aria-label="숨은 쪽지 2" style="left:45%;top:90%"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A2016" stroke-width="2" aria-hidden="true"><path d="M5 4h14v16l-7-4-7 4z"/></svg></button>
+<button type="button" class="kt-spot" data-spot="2" aria-label="숨은 쪽지 3" style="left:62%;top:24%"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A2016" stroke-width="2" aria-hidden="true"><path d="M5 4h14v16l-7-4-7 4z"/></svg></button>
+<button type="button" class="kt-spot" data-spot="3" aria-label="숨은 쪽지 4" style="left:70%;top:88%"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A2016" stroke-width="2" aria-hidden="true"><path d="M5 4h14v16l-7-4-7 4z"/></svg></button>
+<button type="button" class="kt-spot" data-spot="4" aria-label="숨은 쪽지 5" style="left:97%;top:46%"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A2016" stroke-width="2" aria-hidden="true"><path d="M5 4h14v16l-7-4-7 4z"/></svg></button>
+<div class="kt-maplbl" style="position:absolute;left:3%;top:18%;max-width:250px;border-left:1px solid #B8892F;padding-left:14px"><p style="margin:0;font-family:Cinzel,serif;font-size:12px;letter-spacing:.24em;color:#7A5718">01 · GATE</p><p style="margin:6px 0 0;font-family:ChosunCentennial,serif;font-size:21px">출입구</p><p style="margin:4px 0 0;font-size:15px;line-height:1.6;color:#5E5140">번뇌를 문밖에 두고 들어오는 곳</p></div>
+<div class="kt-maplbl" style="position:absolute;right:2%;bottom:-2%;max-width:260px;border-left:1px solid #B8892F;padding-left:14px;background:rgba(239,228,207,.85);padding:10px 14px"><p style="margin:0;font-family:Cinzel,serif;font-size:12px;letter-spacing:.24em;color:#7A5718">02 · MAIN HALL</p><p style="margin:6px 0 0;font-family:ChosunCentennial,serif;font-size:21px">본당</p><p style="margin:4px 0 0;font-size:15px;line-height:1.6;color:#5E5140">잃어버린 꿈을 비추는 곳</p></div>
+</div>
+<div style="margin:28px auto 0;max-width:880px;padding:14px 20px;background:rgba(255,251,242,.92);border:1px dashed #B8892F;display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+<span style="font-family:Cinzel,serif;font-size:12px;letter-spacing:.2em;color:#7A5718;flex:0 0 auto">TREASURE NOTES <span id="kt-found">0</span> / 5</span>
+<span style="font-family:ChosunCentennial,serif;font-size:16px;line-height:1.6;flex:1 1 360px"><span id="kt-clue">산사 그림 속 반짝이는 곳에 쪽지 다섯 장이 숨어 있어요. 눌러서 찾아보세요.</span></span>
+</div>
+
+<div style="margin-top:72px;display:flex;flex-wrap:wrap;gap:48px;align-items:center;justify-content:center">
+<button type="button" data-act="draw" aria-label="오늘의 타로 카드 뽑기" style="flex:0 0 auto;width:220px;height:366px;padding:0;border:0;background:transparent;cursor:pointer;perspective:1000px">
+<div class="kt-flip" id="kt-flip">
+<img src="assets/img/card-back.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:12px;backface-visibility:hidden;box-shadow:0 14px 30px rgba(42,32,22,.35)">
+<div role="img" id="kt-card-face" class="kt-face-front" aria-label="" style="position:absolute;inset:0;width:100%;height:100%;background:#17120C center/cover no-repeat;border-radius:12px;backface-visibility:hidden;box-shadow:0 14px 30px rgba(42,32,22,.35)"></div>
+</div>
+</button>
+<div style="flex:1 1 380px;max-width:520px">
+<p style="margin:0;font-family:Cinzel,serif;font-size:12px;letter-spacing:.28em;color:#7A5718">TAROT IN THE MAIN HALL</p>
+<h3 style="margin:10px 0 0;font-family:ChosunCentennial,serif;font-weight:400;font-size:32px">오늘의 본당 타로</h3>
+<div class="kt-if" data-if="notDrawn">
+<p style="margin:14px 0 0;font-size:17px;line-height:1.8;color:#5E5140">마음속 질문을 하나 떠올리고 카드를 눌러 보세요. 정방향은 본모습, 역방향은 가면을 쓴 모습이에요.</p>
+</div>
+<div class="kt-if" data-if="drawn" hidden>
+<p style="margin:14px 0 0;font-family:ChosunCentennial,serif;font-size:24px"><span id="kt-card-title"></span> <span style="font-size:15px;color:#7A5718"><span id="kt-card-dir"></span></span></p>
+<p style="margin:8px 0 0;font-size:16px;color:#5E5140"><span id="kt-card-keys"></span></p>
+<div style="margin-top:16px;display:flex;gap:14px;align-items:flex-end"><img id="kt-card-char" src="assets/chars/char-17.webp" alt="" style="height:110px;width:auto;filter:drop-shadow(0 6px 8px rgba(42,32,22,.25))"><p style="margin:0;padding:12px 16px;background:#FFFBF2;border:1px solid #D2BB8C;border-radius:16px 16px 16px 2px;font-family:ChosunCentennial,serif;font-size:17px;line-height:1.6">“<span id="kt-card-line"></span>”</p></div>
+<button type="button" data-act="redraw" style="margin-top:18px;padding:12px 22px;border:1px solid #2A2016;background:transparent;color:#2A2016;font-size:15px;font-family:inherit;cursor:pointer">다시 뽑기</button>
+</div>
+</div>
+</div>
+
+<div class="tpx">
+<div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px">
+<div class="tpx-card"><h3 style="margin:0;font-family:ChosunCentennial,serif;font-weight:400;font-size:20px">번뇌의 가면 내려놓기</h3><p style="margin:8px 0 0;font-size:15px;line-height:1.7;color:#5E5140">걱정 한 줄을 적으면 가면이 돼요. 목탁을 두드려 깨뜨리세요.</p></div>
+<div class="tpx-card"><h3 style="margin:0;font-family:ChosunCentennial,serif;font-weight:400;font-size:20px">스물두 알 염주</h3><p style="margin:8px 0 0;font-size:15px;line-height:1.7;color:#5E5140">한 알마다 한 장의 카드가 건네는 위로 한마디.</p></div>
+<div class="tpx-card"><h3 style="margin:0;font-family:ChosunCentennial,serif;font-weight:400;font-size:20px">마당의 보물 쪽지</h3><p style="margin:8px 0 0;font-size:15px;line-height:1.7;color:#5E5140">처마 끝, 현판 뒤, 계단 틈에 숨은 단서가 히든 미션으로 이어져요.</p></div>
+<div class="tpx-card"><h3 style="margin:0;font-family:ChosunCentennial,serif;font-weight:400;font-size:20px">꿈 연등 달기</h3><p style="margin:8px 0 0;font-size:15px;line-height:1.7;color:#5E5140">잃어버린 꿈을 연등에 적어 크루의 마당에 달아요.</p></div>
+</div>
+</div>
+</div>
+<img class="tpx-l" src="assets/img/1048a51a58.webp" alt="" aria-hidden="true">
+<img class="tpx-r" src="assets/img/f60f9a7b73.webp" alt="" aria-hidden="true">
+</section>
+
+<!-- WAITING CREW · DAYLIGHT -->
+<section id="crew" style="background:#F7EEDC;color:#2A2016">
+<div class="walk-art" role="img" aria-label="빛이 쏟아지는 문 너머로 강아지와 함께 걸어가는 소년" style="height:560px"></div>
+<div class="crx">
+<img class="crx-d crx-tl" src="assets/img/20738a6e39.webp" alt="" aria-hidden="true"><img class="crx-d crx-tr" src="assets/img/6c82e8c4ee.webp" alt="" aria-hidden="true"><img class="crx-d crx-bl" src="assets/img/47328798ed.webp" alt="" aria-hidden="true"><img class="crx-d crx-br" src="assets/img/6a5db6b082.webp" alt="" aria-hidden="true">
+<div class="crx-in" style="max-width:880px;margin:0 auto;padding:64px 40px 110px;text-align:center;position:relative">
+<div style="display:flex;gap:14px;align-items:flex-end;justify-content:center;margin:0 0 28px"><img src="assets/chars/char-00.webp" alt="큐레이터 0번 바보와 흰 강아지" style="height:112px;width:auto;flex:0 0 auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.28))"><div style="max-width:470px;background:#FFFBF2;border:1px solid #D2BB8C;border-radius:16px 16px 16px 2px;padding:12px 16px;text-align:left"><span style="display:block;font-size:12px;letter-spacing:.06em;color:#7A5718">큐레이터 · 0번 바보</span><span style="font-family:ChosunCentennial,serif;font-size:16px;line-height:1.6;color:#2A2016">문이 열리는 날, 같이 가자. 내 강아지도 기다리고 있어.</span></div></div>
+<p style="margin:0;font-family:ChosunCentennial,serif;font-size:30px;line-height:1.6">진짜 보물은 금이 아닙니다.<br>당신이 잃어버린 꿈, 그리고 당신의 가능성입니다.</p>
+<p id="join" style="margin:48px 0 14px;font-family:Cinzel,serif;font-size:13px;letter-spacing:.3em;color:#7A5718;scroll-margin-top:28px"><span id="kt-open-label"></span></p>
+<div style="display:flex;justify-content:center;gap:12px" aria-label="오픈까지 남은 시간">
+<div class="crx-box" style="width:96px;padding:16px 0;border:1px solid #D2BB8C;background:#FFFBF2"><div style="font-family:Cinzel,serif;font-size:38px"><span id="kt-cd-d">0</span></div><div id="kt-cd-dl" style="font-size:12px;color:#5E5140">일</div></div>
+<div class="crx-box" style="width:96px;padding:16px 0;border:1px solid #D2BB8C;background:#FFFBF2"><div style="font-family:Cinzel,serif;font-size:38px"><span id="kt-cd-h">00</span></div><div style="font-size:12px;color:#5E5140">시간</div></div>
+<div class="crx-box" style="width:96px;padding:16px 0;border:1px solid #D2BB8C;background:#FFFBF2"><div style="font-family:Cinzel,serif;font-size:38px"><span id="kt-cd-m">00</span></div><div style="font-size:12px;color:#5E5140">분</div></div>
+</div>
+<form id="kt-join" novalidate style="margin:40px auto 0;max-width:560px;display:flex;flex-wrap:wrap;gap:10px">
+<label for="email" style="position:absolute;left:-9999px">이메일</label>
+<input name="website" class="kt-sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input id="email" name="email" type="email" required autocomplete="email" placeholder="이메일을 남기고 대기 크루에 합류하세요" style="flex:1 1 300px;padding:18px 20px;border:1px solid #B89A5E;background:#FFFFFF;font-size:16px;font-family:inherit;color:#2A2016">
+<button type="submit" style="flex:0 0 auto;padding:18px 28px;border:0;background:#2A2016;color:#F1D9A0;font-size:16px;font-weight:700;font-family:inherit;cursor:pointer">대기 크루 합류</button>
+<label class="kt-consent"><input type="checkbox" name="consent" required><span>[필수] 오픈 안내를 받기 위해 이메일을 모으고 쓰는 데 동의해요. 정식 오픈 후 6개월이 지나면 지워요. <a href="privacy.html" target="_blank">자세히 보기</a></span></label>
+</form>
+<div class="kt-if" data-if="joined" hidden><p class="kt-msg" id="kt-join-ok">합류했어요. 오픈하는 날, 당신의 첫 번째 문이 열립니다.</p></div>
+<p style="margin:22px 0 0;font-size:14px;color:#5E5140">합류하면 오픈일에 나의 운명 카드 페이크 1장을 먼저 받아요.</p>
+<div id="beta" class="crx-beta" style="margin:48px auto 0;max-width:640px;padding:28px 30px;border:1px solid #B89A5E;background:#FFFBF2;text-align:left">
+<p style="margin:0;font-family:Cinzel,serif;font-size:12px;letter-spacing:.3em;color:#7A5718"><span id="kt-beta-eye">BETA · 지금 체험할 수 있어요</span></p>
+<h3 style="margin:8px 0 0;font-family:ChosunCentennial,serif;font-weight:400;font-size:24px;line-height:1.4;color:#2A2016">문이 열리기 전에, 마음당을 먼저 걸어 보세요</h3>
+<ul style="margin:12px 0 0;padding-left:18px;font-size:15px;line-height:1.8;color:#5E5140">
+<li>베타 체험판이에요. 휴대폰 브라우저에서 바로 열려요.</li>
+<li><span id="kt-beta-carry"></span></li>
+<li>확률이나 가격 같은 밸런스가 바뀌면 7일 전에 미리 알려 드려요.</li>
+<li>만 19세 이상만 이용할 수 있어요.</li>
+</ul>
+<div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px">
+<a id="kt-beta-go" data-beta-link href="#beta" style="flex:1 1 220px;padding:16px 20px;background:#2A2016;color:#F1D9A0;font-size:16px;font-weight:700;text-align:center;text-decoration:none">지금 베타 체험하기 ›</a>
+<button type="button" data-act="feedback" style="flex:0 1 auto;padding:16px 20px;border:1px solid #2A2016;background:transparent;color:#2A2016;font-size:15px;font-family:inherit;text-align:center;cursor:pointer">의견·버그 보내기</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="kt-lang kt-lang-float" role="group" aria-label="언어 선택" translate="no"><button type="button" data-lang="ko" aria-pressed="true" aria-label="한국어">한국어</button><button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button></div>
+<nav class="kt-dock" aria-label="빠른 이동"><a href="#beta" data-beta-link aria-label="베타 체험하기">베타 체험</a><a href="#top" aria-label="맨 위로 (홈 첫 화면)"><span aria-hidden="true">↑</span>맨 위로</a></nav>
+<footer class="ktf" style="background:#0E0B08;padding:48px 40px 112px;color:#B9AC92;font-size:14px">
+<div style="max-width:1320px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px">
+<span style="font-family:Cinzel,serif;letter-spacing:.1em;color:#E8C77E">K-TAROT · FIND YOUR TRUE CARD</span>
+<a id="kt-youtube" hidden href="#" target="_blank" rel="noopener noreferrer" style="color:#F1D9A0">YouTube</a>
+<span><span id="kt-credit">카드 원화 © K-TAROT</span><div class="kt-if" data-if="contactOn" hidden> · 문의 <a id="kt-contact" href="#" style="color:inherit"></a></div></span>
+</div>
+<div style="max-width:1320px;margin:18px auto 0;padding-top:14px;border-top:1px solid #2A2016;font-size:12.5px;line-height:1.9;color:#A89C84;word-break:keep-all">
+<a href="terms.html" style="color:#CFC3AA">이용약관</a> · <a href="privacy.html" style="color:#CFC3AA"><strong style="font-weight:700">개인정보처리방침</strong></a> · <a href="#" data-act="feedback" style="color:#CFC3AA">의견 보내기</a>
+<br>만 19세 이상 이용할 수 있어요. 쿠키는 현금으로 바꾸거나 다른 사람과 사고팔 수 없어요.
+<div class="kt-if" data-if="bizOn" hidden><br><span id="kt-biz1"></span><br><span id="kt-biz2"></span></div>
+</div>
+</footer>
+</div>
+
+</main>
+
+<dialog class="kt-dlg kt-cdlg" id="kt-card-dlg" aria-labelledby="kt-cd-title">
+<p class="kt-cd-eye">MAJOR ARCANA · <span id="kt-cd-no"></span></p>
+<h3 id="kt-cd-title"></h3>
+<div class="kt-cd-pair">
+<figure><img id="kt-cd-fake" alt="" width="270" height="449"><figcaption>페이크 · 가면</figcaption></figure>
+<figure><img id="kt-cd-orig" alt="" width="270" height="449"><figcaption>오리지널 +1 · 동양화</figcaption></figure>
+</div>
+<div id="kt-cd-body"></div>
+<p class="kt-cd-sub" id="kt-cd-sealsub">+2 ~ +10 · 앱에서 리아트로 열려요</p>
+<ol class="kt-cd-seal" id="kt-cd-seal"></ol>
+<div class="row"><button type="button" id="kt-cd-prev" aria-label="이전 카드">‹</button><button type="button" id="kt-cd-next" aria-label="다음 카드">›</button><span style="flex:1"></span><button type="button" class="primary" id="kt-cd-close">닫기</button></div>
+</dialog>
+<dialog class="kt-dlg" id="kt-feedback" aria-labelledby="kt-fb-title">
+<form id="kt-fb-form" novalidate>
+<h3 id="kt-fb-title">의견·버그 보내기</h3>
+<p style="margin:8px 0 0;font-size:14.5px;line-height:1.7;color:#5E5140">좋았던 점, 불편했던 점, 이상하게 움직인 곳을 적어 주세요. 베타를 다듬는 데 바로 써요.</p>
+<label class="kt-sr" for="kt-fb-kind">종류</label>
+<select id="kt-fb-kind" name="kind"><option value="idea">의견·제안</option><option value="bug">버그·오류</option><option value="other">기타</option></select>
+<label class="kt-sr" for="kt-fb-text">내용</label>
+<textarea id="kt-fb-text" name="message" maxlength="2000" placeholder="예: 숫자 찾기에서 시간이 너무 짧아요"></textarea>
+<label class="kt-sr" for="kt-fb-email">이메일 (선택)</label>
+<input id="kt-fb-email" name="email" type="email" autocomplete="email" placeholder="답장을 받고 싶으면 이메일 (선택)">
+<input name="website" class="kt-sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p id="kt-fb-msg" role="status" style="margin:10px 0 0;min-height:1.4em;font-size:14px;color:#7A4E1A"></p>
+<div class="row"><button type="button" id="kt-fb-close">닫기</button><button type="submit" class="primary">보내기</button></div>
+</form>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/cards.js"></script>
+<script src="js/kt-i18n.js?v=20261219b"></script>
+<script src="js/main.js"></script>
+<script src="js/guide.js?v=20261219a"></script>
+<script src="js/cardintro.js?v=20261219c"></script>
+</body>
+</html>

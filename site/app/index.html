@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>K-TAROT 베타 · 나를 찾는 여정</title>
+<meta name="description" content="K-TAROT 웹 베타. 내 운명 카드를 펼치고, 오늘의 타로를 뽑고, 한국풍 타로 카드 22장을 모아 보세요. 만 19세 이상.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1A1430">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="K-TAROT 베타">
+<meta property="og:description" content="내 운명 카드를 펼쳐 보세요. 만 19세 이상 웹 베타.">
+<meta property="og:image" content="https://ktarot-nine.vercel.app/assets/img/og.jpg">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/img/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/fonts.css">
+<style>
+html,body{margin:0;height:100%;background:#0E0B08;overflow:hidden;overscroll-behavior:none;-webkit-text-size-adjust:100%}
+body{font-family:ChosunCentennial,serif;color:#F3EAD8;-webkit-tap-highlight-color:transparent}
+#kt-stage{position:fixed;left:0;top:0;width:390px;height:844px;transform-origin:0 0;overflow:hidden;background:#0E0B08}
+#kt-screen{position:absolute;inset:0;overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#kt-screen *{box-sizing:border-box}
+a{color:inherit;text-decoration:none}
+.kt-soon{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:40px 32px;text-align:center;background:radial-gradient(ellipse at 50% 30%,#2A1F4A 0%,#120E22 60%,#0E0B08 100%)}
+.kt-soon-eye{margin:0;font-family:Cinzel,serif;font-size:12px;letter-spacing:.3em;color:#B9AC92}
+.kt-soon h1{margin:0;font-size:30px;font-weight:400;color:#E8C77E}
+.kt-soon p{margin:0;font-size:15px;line-height:1.7;color:#D8CDB6}
+.kt-soon-btn{margin-top:18px;display:block;width:220px;padding:15px 0;border-radius:12px;background:#C9A24E;color:#1B1408;font-size:16px}
+.kt-soon-back{width:220px;padding:13px 0;border-radius:12px;border:1px solid #6B5E44;background:transparent;color:#D8CDB6;font:inherit;font-size:15px;cursor:pointer}
+#kt-toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));z-index:99;max-width:min(340px,90vw);padding:12px 18px;border-radius:12px;background:rgba(20,16,34,.94);border:1px solid #6B5E44;color:#F3EAD8;font-size:14px;line-height:1.5;text-align:center;opacity:0;transform:translate(-50%,10px);transition:opacity .25s,transform .25s;pointer-events:none}
+#kt-toast.on{opacity:1;transform:translate(-50%,0)}
+#kt-boot{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Cinzel,serif;letter-spacing:.3em;color:#8A7A58}
+</style>
+<style id="kt-screen-css"></style>
+</head>
+<body>
+<div id="kt-stage"><div id="kt-screen"><div id="kt-boot">K-TAROT</div></div></div>
+<noscript><p style="color:#fff;padding:24px">K-TAROT 베타는 자바스크립트가 켜져 있어야 열려요.</p></noscript>
+<script src="js/time.js?v=20261218a"></script>
+<script src="../js/config.js"></script>
+<script src="js/boot.js?v=20261219m"></script>
+<script src="../js/kt-i18n.js?v=20261219b"></script>
+<script src="js/cards.js?v=20261218a"></script>
+<script src="js/shared.js?v=20261218a"></script>
+<script src="js/dc.js?v=20261219a"></script>
+<script src="vendor/supabase-2.120.0.js"></script>
+<script src="js/auth.js?v=20261218a"></script>
+<script src="js/cfg.js?v=review1217c"></script>
+<script src="js/bug.js?v=20261217d"></script>
+<script src="js/srv.js?v=20261219b"></script>
+<script src="js/minor.js?v=20261219b"></script>
+<script src="js/tabs.js?v=20261219a"></script>
+<script src="js/gosa-link.js?v=20261216b"></script>
+<script src="js/year-link.js?v=20261218a"></script>
+<script src="js/start.js?v=20261218a"></script>
+</body>
+</html>

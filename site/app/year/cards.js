@@ -1,0 +1,245 @@
+/* 2027 올해의 카드: 22장 (이름·그림=앱 운명 카드와 같음, 올해 주제 th는 이 페이지 전용) */
+window.KT_YEAR = [
+{
+"ko": "바보",
+"en": "The Fool",
+"img": "2da4fdc40758ca34eb83690e0c9795a9",
+"th": "처음이라 망설였던 일에 한 걸음 다가가는 해예요.",
+"thEn": "This year, take a first step toward something you’ve never tried.",
+"up": "새로운 출발 · 순수함 · 해방",
+"upEn": "New start · Innocence · Freedom",
+"ln": "준비는 덜 돼도 괜찮아. 일단 한 걸음!",
+"lnEn": "It's okay if you're not ready. Just take one step!"
+},
+{
+"ko": "마법사",
+"en": "The Magician",
+"img": "e8fc2fe8ef1e92f683a8ebe0a74fc8db",
+"th": "가진 재주를 펼치는 해예요. 머릿속에만 있던 계획 하나를 꺼내 봐요.",
+"thEn": "Put your talents to work this year. Bring one of your ideas to life.",
+"up": "자신감 · 창조력 · 실력",
+"upEn": "Confidence · Creativity · Skill",
+"ln": "하늘의 뜻을 땅에 펼칠 도구는 이미 네 손에 있어.",
+"lnEn": "The tools to bring heaven's will to earth are already in your hands."
+},
+{
+"ko": "여사제",
+"en": "The High Priestess",
+"img": "7bb43dcb19ade48e0dd6803d70563000",
+"th": "고요한 배움의 해예요. 책을 덮은 뒤 마음에 남는 소리에 귀 기울여 봐요.",
+"thEn": "Make time for quiet study this year. Trust what your intuition tells you.",
+"up": "직관력 · 지성 · 배움",
+"upEn": "Intuition · Intellect · Learning",
+"ln": "답은 이미 네 마음속 글자로 적혀 있어.",
+"lnEn": "The answer is already written in your heart."
+},
+{
+"ko": "여황제",
+"en": "The Empress",
+"img": "9cfd9b4b83617db0f5c5221c2a890c4b",
+"th": "정성껏 가꾼 것들이 자라는 해예요. 나를 돌볼 시간도 남겨 둬요.",
+"thEn": "Give what you’ve planted room to grow this year. Save some time for yourself, too.",
+"up": "풍요 · 성장 · 포용력",
+"upEn": "Abundance · Growth · Embrace",
+"ln": "충분히 잘 자라고 있어. 오늘은 너를 돌봐.",
+"lnEn": "You're growing just fine. Take care of yourself today."
+},
+{
+"ko": "황제",
+"en": "The Emperor",
+"img": "77f27e233df3bcffc6b2e7b0fae05f17",
+"th": "내 삶의 기초를 다지는 해예요. 꾸준히 지킬 수 있는 약속부터 정해 봐요.",
+"thEn": "Build a firm foundation this year. Start with one promise you can keep.",
+"up": "통솔력 · 안정 · 책임감",
+"upEn": "Leadership · Stability · Responsibility",
+"ln": "흔들려도 자리를 지키는 게 왕의 일이지.",
+"lnEn": "Holding your place even when shaken — that's a king's work."
+},
+{
+"ko": "교황",
+"en": "The Hierophant",
+"img": "edb4075de81493e85b8b569ca77e1493",
+"th": "배우고 나누는 해예요. 스승에게 배운 한 가지를 누군가에게 전해 봐요.",
+"thEn": "This year, pass on something a mentor taught you.",
+"up": "도덕 · 규범 · 정신적 멘토",
+"upEn": "Morals · Tradition · Spiritual mentor",
+"ln": "바른 길은 느려 보여도 가장 멀리 간다.",
+"lnEn": "The right path looks slow but goes the farthest."
+},
+{
+"ko": "연인",
+"en": "The Lovers",
+"img": "4037189eb42f6720fe15fdf01e650089",
+"th": "마음이 통하는 사람과 함께하는 해예요. 중요한 선택 앞에선 내 마음도 살펴봐요.",
+"thEn": "Grow closer to someone who understands you. Let your own values guide your choices this year.",
+"up": "지금 이 순간의 행복 · 찰떡궁합",
+"upEn": "Joy · Compatibility",
+"ln": "함께 있을 때 제일 잘 웃는 사람을 데려와.",
+"lnEn": "Bring the person who makes you laugh the most."
+},
+{
+"ko": "전차",
+"en": "The Chariot",
+"img": "eccef217af4f5c8938d7a05ef76a06fa",
+"th": "목표를 향해 힘차게 나아가는 해예요. 가고 싶은 방향부터 정해 봐요.",
+"thEn": "Choose a direction this year and move toward it with confidence.",
+"up": "용기 · 질주 · 승리",
+"upEn": "Courage · Drive · Victory",
+"ln": "과녁은 하나야. 함께 달리자.",
+"lnEn": "One goal. Let’s go for it together."
+},
+{
+"ko": "힘",
+"en": "Strength",
+"img": "7c504a7a6f57bea7920138d8d69d3b88",
+"th": "다정함이 힘이 되는 해예요. 지친 날엔 나에게도 따뜻한 말을 건네 봐요.",
+"thEn": "Let kindness be your strength this year. On hard days, be gentle with yourself, too.",
+"up": "인내 · 배려 · 끝까지 버팀",
+"upEn": "Patience · Kindness · Endurance",
+"ln": "호랑이도 다정하게 다루면 고양이가 돼.",
+"lnEn": "Even a tiger becomes a cat when treated gently."
+},
+{
+"ko": "은둔자",
+"en": "The Hermit",
+"img": "f2dd9b4593f8b48391f310bcd66af37d",
+"th": "혼자만의 시간을 깊이 누리는 해예요. 오래 품은 질문을 천천히 들여다봐요.",
+"thEn": "Make time for yourself this year. Sit with a question you’ve carried for a while.",
+"up": "자아성찰 · 신념 · 전문가",
+"upEn": "Reflection · Conviction · Mastery",
+"ln": "등불은 내 발밑만 비추면 충분하다.",
+"lnEn": "A lantern only needs to light the ground at my feet."
+},
+{
+"ko": "운명의 수레바퀴",
+"en": "Wheel of Fortune",
+"img": "7d2e113560cc635afed1af622be6573a",
+"th": "흐름이 달라지는 해예요. 다시 찾아온 기회를 눈여겨봐요.",
+"thEn": "As things shift this year, look out for a second chance.",
+"up": "타이밍 · 행운 · 운명적 시작",
+"upEn": "Timing · Luck · Fated beginning",
+"ln": "판은 돌아. 좋은 곡은 다시 나와.",
+"lnEn": "The record keeps spinning. Your favorite song will come around again."
+},
+{
+"ko": "정의",
+"en": "Justice",
+"img": "bd1b89fd22beb7a9aea8b153927e8cb1",
+"th": "공정한 선택을 연습하는 해예요. 내 결정이 다른 사람에게 닿는 모습도 살펴봐요.",
+"thEn": "This year, weigh your choices carefully. Consider how they affect others.",
+"up": "공정 · 균형 · 노력의 대가",
+"upEn": "Fairness · Balance · Reward for effort",
+"ln": "공정함은 모두에게 같다. 내가 지켜본다.",
+"lnEn": "The same rules apply to everyone. I’m watching."
+},
+{
+"ko": "매달린 남자",
+"en": "The Hanged Man",
+"img": "e0821f3fe6561fb9c46a21f960669093",
+"th": "잠시 멈춰 보는 해예요. 익숙한 풍경도 다른 자리에서 바라봐요.",
+"thEn": "Give yourself time to pause this year. Look at something familiar from a new angle.",
+"up": "인내 · 멈춤 · 희생",
+"upEn": "Patience · Pause · Sacrifice",
+"ln": "거꾸로 보면 길이 보여. 조금만 기다려.",
+"lnEn": "Turn your view upside down. Give it a moment, and you’ll see the way."
+},
+{
+"ko": "죽음",
+"en": "Death",
+"img": "5bf90026d36f2e2be0e22b87d9db1e29",
+"th": "한 시절을 마무리하는 해예요. 새로 시작하고 싶은 일에 자리를 내줘요.",
+"thEn": "This year, let one chapter close to make room for a new beginning.",
+"up": "끝과 시작 · 리셋 · 전환기",
+"upEn": "Ending and beginning · Reset · Transition",
+"ln": "끝난 자리에서 새것이 태어난다.",
+"lnEn": "Something new is born where things end."
+},
+{
+"ko": "절제",
+"en": "Temperance",
+"img": "0fb14bd36e3299ebfacdfd5abaafbe14",
+"th": "나에게 맞는 균형을 찾는 해예요. 일과 쉼의 비율을 조금씩 맞춰 봐요.",
+"thEn": "Find your rhythm this year. Try small changes to the way you balance work and rest.",
+"up": "균형 · 소통 · 조화",
+"upEn": "Balance · Communication · Harmony",
+"ln": "물과 불도 알맞게 섞으면 약이 돼.",
+"lnEn": "Even water and fire become medicine when mixed just right."
+},
+{
+"ko": "악마",
+"en": "The Devil",
+"img": "cbbe0ef4b384e4c89accd5e073035288",
+"th": "나를 붙잡는 습관을 살피는 해예요. 내가 정말 원하는 게 뭔지 물어봐요.",
+"thEn": "Notice which habits hold you back this year. Ask yourself what you really want.",
+"up": "유혹 · 집착 · 욕망",
+"upEn": "Temptation · Attachment · Desire",
+"ln": "갖고 싶지? 하지만 너를 묶는 건 네 마음이야.",
+"lnEn": "You want it, don't you? But what binds you is your own heart."
+},
+{
+"ko": "타워",
+"en": "The Tower",
+"img": "309fcbb5c0a168d3877fa49d5464360c",
+"th": "변화 속에서 기초를 다시 살피는 해예요. 꼭 남기고 싶은 것부터 골라 봐요.",
+"thEn": "As things change this year, decide what’s worth keeping as you rebuild.",
+"up": "변화 · 각성 · 근본적 개혁",
+"upEn": "Change · Awakening · Transformation",
+"ln": "무너진 자리에 더 높은 탑을 쌓자.",
+"lnEn": "Let's build a taller tower where the old one fell."
+},
+{
+"ko": "스타",
+"en": "The Star",
+"img": "f8de662bf05a214d9020813218ad5da5",
+"th": "희망을 다시 키우는 해예요. 한동안 잊고 지낸 꿈에 작은 시간을 내줘요.",
+"thEn": "Give hope a little room this year. Make time for a dream you’ve set aside.",
+"up": "희망 · 눈부신 재능 · 회복",
+"upEn": "Hope · Dazzling talent · Recovery",
+"ln": "어서 와. 번뇌는 문밖에 두고, 나를 따라와.",
+"lnEn": "Welcome. Leave your worries outside the gate and follow me."
+},
+{
+"ko": "달",
+"en": "The Moon",
+"img": "99ca71001766965feab9a9034d2fe391",
+"th": "상상력이 깊어지는 해예요. 흐릿한 마음은 새벽이 올 때까지 기다려 줘요.",
+"thEn": "Let your imagination wander this year. Give yourself time to see things clearly.",
+"up": "직감 · 예술 · 모호함",
+"upEn": "Instinct · Art · Ambiguity",
+"ln": "보이는 게 전부는 아니야. 새벽을 기다려.",
+"lnEn": "What you see isn't everything. Wait for dawn."
+},
+{
+"ko": "태양",
+"en": "The Sun",
+"img": "b282f96ea690d84f570b59706975f299",
+"th": "기쁨을 나누는 해예요. 애써 이룬 작은 성과도 함께 축하해요.",
+"thEn": "Share your joy this year. Celebrate even the smallest wins with people you love.",
+"up": "성공 · 축복 · 활기",
+"upEn": "Success · Blessing · Vitality",
+"ln": "아침이 왔어! 네 가면이 깨졌어!",
+"lnEn": "Morning is here! Your mask has fallen away!"
+},
+{
+"ko": "심판",
+"en": "Judgement",
+"img": "5e9029bef0a0c9aab853fdcddd91ab1c",
+"th": "다시 도전하는 해예요. 마음 한구석에 남은 꿈을 한 번 더 펼쳐 봐요.",
+"thEn": "This year, give a dream you still care about another chance.",
+"up": "기사회생 · 터닝 포인트 · 재도전",
+"upEn": "Comeback · Turning point · Second chances",
+"ln": "다시 부르면, 다시 일어나면 돼.",
+"lnEn": "When you hear the call, rise again."
+},
+{
+"ko": "세계",
+"en": "The World",
+"img": "d8e38a35a816c1f5368c63dab41acc56",
+"th": "한 바퀴를 마무리하는 해예요. 다음 여정에 앞서 걸어온 길을 돌아봐요.",
+"thEn": "You’ve come full circle. Take a moment this year to see how far you’ve come.",
+"up": "완성 · 성취 · 해피엔딩",
+"upEn": "Completion · Achievement · Happy ending",
+"ln": "한 바퀴 다 돌았네. 이제 네가 세계야.",
+"lnEn": "You've come full circle. Now you are the world."
+}
+];

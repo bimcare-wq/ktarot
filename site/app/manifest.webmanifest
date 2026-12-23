@@ -1,0 +1,15 @@
+{
+  "name": "K-TAROT 베타",
+  "short_name": "K-TAROT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E0B08",
+  "theme_color": "#1A1430",
+  "lang": "ko",
+  "icons": [
+    { "src": "../assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "../assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,14 @@
+Copyright (c) 2026 K-TAROT. All rights reserved.
+
+이 저장소는 오픈소스 라이선스가 아니에요. (This is not an open-source license.)
+
+허용: 코드를 읽기, GitHub에서 포크하기, 자기 컴퓨터에서 실행해 보기, 이 저장소에 PR 보내기.
+허락이 필요한 것: 다른 서비스나 제품에 쓰기, 다시 배포하기, 판매하기.
+카드 그림·캐릭터·로고·카드 해설 글은 작가 타로제이와 K-TAROT의 저작물이며 허락 없이 쓸 수 없어요.
+
+Allowed: reading the code, forking on GitHub, running it locally, and opening pull requests here.
+Permission required: use in other products or services, redistribution, or sale.
+Card art, characters, logos and card texts belong to the artist TarotJ and K-TAROT.
+
+포함된 외부 라이브러리는 각자의 라이선스를 따라요. (Bundled third-party libraries keep their own licenses,
+e.g. site/app/vendor/supabase-LICENSE.txt.)

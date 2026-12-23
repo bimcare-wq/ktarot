@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>마음당 개업고사 · 연등 달기 | K-TAROT</title>
+<meta name="description" content="K-TAROT 정식 오픈 날, 기와에 소원을 적고 연등을 달아 하늘로 올려요. 이름은 주춧돌에 새겨져요.">
+<meta name="theme-color" content="#120C4C">
+<meta property="og:title" content="마음당 개업고사 · 연등 달기">
+<meta property="og:description" content="기와에 소원을 적으면 편지가 되어 연등에 매달리고, 하늘로 올라가 K-TAROT을 밝혀요.">
+<meta property="og:image" content="https://ktarot-nine.vercel.app/assets/img/og.jpg">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/img/icon-192.png">
+<link rel="stylesheet" href="../../css/fonts.css">
+<link rel="stylesheet" href="gosa.css?v=20261217-wish6">
+</head>
+<body>
+<div class="phone">
+  <div class="stage" id="stage">
+    <div class="world" id="world">
+      <div class="sky" id="sky"></div>
+      <div class="ground"></div>
+    </div>
+    <div class="title" id="title"><h1 data-en="Maeumdang Opening Rite">마음당 개업고사</h1><p>2027. 01. 01</p><div class="sub" id="sub"></div></div>
+    <button type="button" class="stone" id="stone" aria-label="주춧돌 이름 모두 보기"><span class="names" id="names"></span><span class="more" id="more"></span></button>
+    <div class="ov" id="ov">
+      <div class="giwa" id="giwa"><div class="wish" id="gw"></div><div class="nm" id="gn"></div></div>
+      <div class="paper" id="paper"><div class="wish" id="pw"></div><div class="nm" id="pn"></div></div>
+      <div class="env" id="env"></div>
+      <div class="hero" id="hero"><img id="heroImg" alt=""></div>
+      <div class="cap" id="cap"><small id="cap1"></small><b data-en="May your wish reach the sky">그 소원이 하늘에 닿기를</b><span id="cap2"></span></div>
+    </div>
+    <div id="wishActions" class="wishActions" hidden>
+      <button type="button" id="wishShare" data-en="Share my wish">내 소원 자랑하기</button>
+      <button type="button" id="wishKeep" data-en="Save my wish">내 소원 간직하기</button>
+    </div>
+    <div class="tools">
+      <a class="back" href="../#/App3_Home" data-en="‹ Home">‹ 홈</a>
+      <span class="gap"></span>
+      <button type="button" id="skyBtn">하늘 보기 ▲</button>
+      <button type="button" id="langBtn">EN</button>
+      <button type="button" id="muteBtn" aria-label="소리 끄기">♪</button>
+    </div>
+  </div>
+
+  <button type="button" class="cta" id="cta">연등 달고 소원 빌기</button>
+  <p class="note" id="note" data-en="Write a wish on a roof tile. It becomes a letter, hangs from a lantern and rises to the sky.<br>Every lantern lights up K-TAROT together.">기와에 소원을 적으면 편지가 되어 연등에 매달리고, 하늘로 올라가요.<br>모든 연등이 모여 K-TAROT을 밝혀요.</p>
+
+  <section class="sheet" id="sheet">
+    <div class="tag" data-en="CHOOSE A LANTERN">연등 고르기</div>
+    <h2 data-en="Which lantern will you hang?">어떤 연등을 달까요?</h2>
+    <div class="tiers" id="tiers" role="radiogroup" aria-label="연등 종류"></div>
+    <p class="paidoff" id="paidOff" hidden data-en="Support lanterns open soon. For now you can hang a free 'Heart' lantern.">후원 연등은 곧 열려요. 지금은 '마음만' 연등을 달 수 있어요.</p>
+    <label for="inName" data-en="Name <span>(carved on the foundation stone)</span>">이름 <span>(주춧돌에 새겨져요)</span></label>
+    <input id="inName" maxlength="10" autocomplete="nickname" placeholder="원하는 이름 (10글자까지)" data-en-ph="Any name you like (up to 10)">
+    <label for="inWish" data-en="Your wish on the roof tile <span>(only you can see it)</span>">기와에 적을 소원 <span>(나만 봐요)</span></label>
+    <textarea id="inWish" rows="2" maxlength="40" placeholder="올해는 마음이 편안하기를" data-en-ph="May my heart be at peace this year"></textarea>
+    <div class="paid" id="paidBox">
+      <div class="pays" id="pays" role="radiogroup"></div>
+      <p class="hint" id="payHint"></p>
+      <label class="check"><input type="checkbox" id="agree"> <span data-en="This is support, not a donation, so no donation receipt is issued. When the paid service starts, lit lanterns turn into cookies worth twice their price. You can get a refund until then.">연등 달기는 기부가 아닌 후원이며 기부금 영수증은 나오지 않아요. 정식 유료 서비스가 시작되면 켜진 연등 값의 2배를 쿠키로 바꿔 드려요. 쿠키로 바꾸기 전에는 환불받을 수 있어요.</span></label>
+    </div>
+    <label class="check"><input type="checkbox" id="agreeName"> <span data-en="I agree that my name is shown on the foundation stone.">이름이 주춧돌에 공개되는 데 동의해요.</span></label>
+    <button type="button" class="go" id="go">소원 올리기</button>
+    <p class="msg" id="msg" role="status"></p>
+  </section>
+
+  <section class="sheet mine" id="mine" hidden>
+    <div class="tag" data-en="MY LANTERNS">내 연등</div>
+    <div id="mineList"></div>
+    <div class="bank" id="bank" hidden>
+      <div class="row"><span class="k" data-en="Bank account">입금 계좌</span><span id="bkAcc"></span></div>
+      <div class="row"><span class="k" data-en="Account holder">받는 분</span><span id="bkHolder"></span></div>
+      <p class="s" data-en="Use the depositor name shown above exactly. Your lantern lights up within a day after we confirm it.">위 '내 연등'에 나온 입금자명을 꼭 그대로 적어 주세요. 확인되면 하루 안에 연등에 불이 켜져요.</p>
+    </div>
+  </section>
+  <p class="foot"><span data-en="Contact">문의</span> <span id="contact"></span></p>
+</div>
+
+<dialog id="wishDialog" aria-labelledby="wishHeading">
+  <div class="wishHead"><h2 id="wishHeading"></h2><button type="button" id="wishClose" aria-label="닫기">×</button></div>
+  <canvas id="wishCanvas" width="1080" height="1350" role="img" aria-label="연등 기념 카드"></canvas>
+  <img id="wishPic" alt="연등 기념 카드" hidden>
+  <div id="wishOptions">
+    <label><input type="checkbox" id="wishText"> <span data-en="Include wish">소원 넣기</span></label>
+    <label><input type="checkbox" id="wishName"> <span data-en="Include name">이름 넣기</span></label>
+  </div>
+  <p id="wishNotice" role="status"></p>
+  <button type="button" id="wishSend" disabled></button>
+  <a id="wishSave" download="KTAROT-Wish-2027.png" hidden></a>
+  <a id="wishExt" hidden></a>
+</dialog>
+<div class="modal" id="modal" hidden>
+  <div class="box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <h3 id="mTitle" data-en="Names on the foundation stone">주춧돌에 새겨진 이름</h3>
+    <div class="all" id="allNames"></div>
+    <button type="button" id="mClose" data-en="Close">닫기</button>
+  </div>
+</div>
+<div id="toast" role="status"></div>
+
+<script src="../../js/config.js"></script>
+<script src="../vendor/supabase-2.120.0.js"></script>
+<script src="gosa.js?v=20261217-wish6"></script>
+</body>
+</html>

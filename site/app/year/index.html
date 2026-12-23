@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2027 나의 올해 카드 | K-TAROT</title>
+<meta name="description" content="태어난 달과 날만 넣으면 2027년 당신에게 오는 타로 카드 한 장을 알려 드려요. 무료, 저장하지 않아요.">
+<meta name="theme-color" content="#120C4C">
+<meta property="og:title" content="2027 나의 올해 카드 · K-TAROT">
+<meta property="og:description" content="태어난 달과 날만 넣으면, 올해 나에게 오는 카드 한 장.">
+<meta property="og:image" content="https://ktarot-nine.vercel.app/assets/img/og.jpg">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/img/icon-192.png">
+<link rel="stylesheet" href="../../css/fonts.css">
+<link rel="stylesheet" href="year.css?v=20261218b">
+</head>
+<body>
+<main class="phone" id="main">
+  <div class="tools">
+    <a class="logo" href="../../">K-TAROT</a>
+    <span class="gap"></span>
+    <button type="button" id="langBtn">EN</button>
+  </div>
+
+  <section class="hero" id="hero">
+    <p class="yr">2027</p>
+    <h1 data-en="Your Card of the Year">나의 올해 카드</h1>
+    <p class="sub" data-en="Choose your birth month and day<br>to reveal your tarot card for 2027.">태어난 달과 날만 넣으면,<br>올해 나에게 오는 카드 한 장을 알려 드려요.</p>
+    <div class="flip" id="flip">
+      <div class="inner" id="inner">
+        <img class="face back" src="../../assets/img/card-back.webp" alt="">
+        <img class="face front" id="front" alt="">
+      </div>
+    </div>
+    <form class="form" id="form">
+      <label><span data-en="Month">월</span>
+        <select aria-describedby="error" aria-required="true" id="mm" aria-label="태어난 월"></select></label>
+      <label><span data-en="Day">일</span>
+        <select aria-describedby="error" aria-required="true" id="dd" aria-label="태어난 날"></select></label>
+      <button type="submit" class="go" id="go" data-en="Reveal my 2027 card">올해의 카드 뒤집기</button>
+    </form>
+    <p class="hint" id="hint" data-en="No birth year needed. We don’t save your birthday.">태어난 해는 필요 없어요. 생일은 저장하지 않아요.</p>
+    <p id="error" role="alert"></p>
+  </section>
+
+  <section class="res" id="res" hidden>
+    <p class="no" id="rNo"></p>
+    <h2 id="rName" tabindex="-1" aria-describedby="rTh"></h2>
+    <p class="th" id="rTh"></p>
+    <div class="keys" id="rKeys"></div>
+    <blockquote id="rLn"></blockquote>
+    <details class="how">
+      <summary data-en="How is my card calculated?">어떻게 나왔나요?</summary>
+      <p id="rHow"></p>
+    </details>
+    <div class="acts">
+      <button type="button" id="saveBtn" class="go" data-en="Save my card">이미지로 간직하기</button>
+      <button type="button" id="shareBtn" data-en="Send to a friend">친구에게 보내기</button>
+      <button type="button" id="againBtn" class="ghost" data-en="Try another date">다른 날짜로 보기</button>
+    </div>
+    <p class="msg" id="msg" role="status"></p>
+    <textarea id="copy" readonly hidden></textarea>
+  </section>
+
+  <section class="next">
+    <a class="card" href="../">
+      <b data-en="One free card every morning">매일 아침 카드 한 장, 무료</b>
+      <span data-en="Your destiny card, today’s reading and a hidden number game ›">운명 카드 · 오늘의 카드 · 숨은 숫자 찾기 ›</span>
+    </a>
+    <a class="card" href="../gosa/">
+      <b data-en="Opening ceremony · Midnight, Jan 1 (KST)">1월 1일 0시, 마음당 개업고사</b>
+      <span data-en="Make a New Year’s wish and hang a lantern ›">올해 소원을 적고 연등을 달아요 ›</span>
+    </a>
+  </section>
+  <p class="foot" data-en="Just for fun · For ages 19+ · K-TAROT">재미로 보는 카드예요 · 만 19세 이상 · K-TAROT</p>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlgH">
+  <div class="dHead"><h2 id="dlgH" data-en="Save my card">내 카드 간직하기</h2><button type="button" id="dlgX" autofocus aria-label="닫기">×</button></div>
+  <div class="fmt" role="radiogroup" id="fmt" aria-label="그림 크기">
+    <button type="button" role="radio" id="fmtFeed" aria-checked="true" data-en="Post 4:5">피드 4:5</button>
+    <button type="button" role="radio" id="fmtStory" aria-checked="false" data-en="Story 9:16">스토리 9:16</button>
+  </div>
+  <canvas hidden aria-hidden="true" id="cv" width="1080" height="1350"></canvas>
+  <img id="pic" alt="" hidden>
+  <a id="save" class="go" download="KTAROT-2027-card.png" hidden data-en="Download PNG">내 기기에 저장 · PNG</a>
+  <button type="button" id="send" class="go" hidden data-en="Share this image">이 그림으로 공유하기</button>
+  <a id="ext" class="go" hidden></a>
+  <p class="msg" id="dMsg" role="status"></p>
+</dialog>
+<script src="cards.js?v=20261217b"></script>
+<script src="year.js?v=20261218c"></script>
+</body>
+</html>

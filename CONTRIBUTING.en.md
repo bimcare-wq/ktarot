@@ -11,17 +11,17 @@ Site: https://ktarot-nine.vercel.app · 한국어: [CONTRIBUTING.md](CONTRIBUTIN
 - Writing in English is fine. We may reply with the help of translation tools.
 
 ## Join as a developer
-The service code repository is **private**, because it holds the original card artwork.
-Developers who want to build with us are invited to it.
+The front-end code lives in this repository. Anyone can read it and open a PR.
+Artwork, video and fonts are removed or replaced with blank images of the same size. Server code and admin screens are not included.
 
-1. Open an [Idea issue](../../issues/new?template=idea.yml) with **[Dev]** at the start of the title.
-   Tell us what you'd like to work on, the tech you've used, and your GitHub username.
-   Please do not post email addresses or phone numbers.
-2. After a short conversation, if we agree to work together, we invite you to the private code repository.
-3. Once invited:
-   - Work on your own branch and open a PR. Only the maintainer merges into `main` (production).
-   - Never commit secret keys. Original artwork never leaves the repository.
+1. For larger work, open an [Idea issue](../../issues/new?template=idea.yml) with **[Dev]** in the title first. Small fixes can go straight to a PR.
+2. Fork, work on a branch, and run both checks before opening the PR (the test needs `npm install --no-save playwright`).
+   - `python3 tools/check.py`
+   - `node tests/smoke.cjs`
+3. Once the maintainer approves, we port the change into the live service.
+   - Never commit secret keys. Leave the blank images as they are.
    - If AI helped write your code, say so in the PR. All code passes the same automated checks.
+   - By opening a PR you agree that K-TAROT may use the contributed code in its service.
 4. If your idea is adopted, we agree on scope and compensation together at that point.
 
 ## Please

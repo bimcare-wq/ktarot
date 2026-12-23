@@ -1,0 +1,39 @@
+# 모든 푸시와 PR 에서 같은 검사를 돌려요. 사람이 쓴 코드든 Claude가 쓴 코드든 똑같이.
+name: 검사
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: 비밀 키·보안 규칙·문법
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: python3 tools/check.py
+
+  smoke:
+    name: 브라우저로 모든 화면 열어 보기
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save --no-audit --no-fund playwright@1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/smoke.cjs
